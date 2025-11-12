@@ -1,12 +1,12 @@
 #!/bin/bash
 
+# Deklarasi Variable
 productName=""
 productPrice=0
 productDiscount=0
 
-loop=true
-
-while [ loop ]; do
+# Loop untuk proses tanpa henti
+while [ true ]; do
     
     # Input Data
     read -p "Masukkan Nama Produk : " productName
@@ -32,8 +32,8 @@ while [ loop ]; do
     pilihan="t"
     read -p "Apakah ingin menghitung produk lain? (y/n): " pilihan
     
+    # Memilih untuk lanjut atau menghentikan aplikasi
     if [ "${pilihan,,,}" = "y" ]; then
-        loop=true
         clear
     else
         break
